@@ -1,0 +1,3 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+12:08:25	1337/1337	---MCZ	404	error ('Not%20Found')	text/html	etag:1753741116-ssl-df	https://externaljznnxff.netlify.app/robots.txt		(from )
+12:08:25	9974/9974	---MCZ	200	added ('OK')	text/html	etag:%22fbb557e6ff516d116b49f820914405f2-ssl-df%22	https://externaljznnxff.netlify.app/	C:/vertex.xit/vertex.xit/externaljznnxff.netlify.app/index.html	(from )
